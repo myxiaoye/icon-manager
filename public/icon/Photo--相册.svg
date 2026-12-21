@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>photo</title>
+    <defs>
+        <linearGradient x1="7.936%" y1="10.321%" x2="93.387%" y2="92.986%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#E7E7EB" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="0" y="0" width="48" height="48" rx="10.909091"></rect>
+        <rect id="path-4" x="0" y="0" width="48" height="48" rx="10.909091"></rect>
+        <filter x="-3.1%" y="-3.1%" width="106.2%" height="106.2%" filterUnits="objectBoundingBox" id="filter-6">
+            <feGaussianBlur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.100728144   0 0 0 0 0.395375639   0 0 0 0 0.700067935  0 0 0 0.625245848 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="photo">
+            <path d="M0,46.3636364 L0,13.6363636 C0,6.10520455 6.10520455,0 13.6363636,0 L46.3636364,0 C53.8947955,0 60,6.10520455 60,13.6363636 L60,46.3636364 C60,53.8947955 53.8947955,60 46.3636364,60 L13.6363636,60 C6.10520455,60 0,53.8947955 0,46.3636364 Z" id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <g id="路径-+-路径-+-椭圆形蒙版" transform="translate(6, 6)">
+                <mask id="mask-3" fill="white">
+                    <use xlink:href="#path-2"></use>
+                </mask>
+                <use id="蒙版" fill="#378FEA" fill-rule="nonzero" xlink:href="#path-2"></use>
+                <path d="M38.7147748,28.7455511 L49.3353312,44.8531398 C51.0638116,47.4746645 49.2200475,51 46.1204918,51 L24.8795082,51 C21.7799525,51 19.9361884,47.4746645 21.6646688,44.8531398 L32.2852252,28.7455511 C33.8198019,26.4181496 37.1801981,26.4181496 38.7147748,28.7455511 Z" id="路径" fill="#FFFFFF" fill-rule="nonzero" opacity="0.903366815" mask="url(#mask-3)"></path>
+                <path d="M17.7544632,25.7299925 L31.3348879,45.9510145 C33.0706988,48.5356394 31.206802,52 28.0804381,52 L0.919588727,52 C-2.20680784,52 -4.07070457,48.5356394 -2.33488063,45.9510145 L11.2455636,25.7299925 C12.7946588,23.4233358 16.205368,23.4233358 17.7544632,25.7299925 Z" id="路径" fill="#FFFFFF" fill-rule="nonzero" opacity="0.903552827" mask="url(#mask-3)"></path>
+                <circle id="椭圆形" fill="#E78D25" fill-rule="nonzero" mask="url(#mask-3)" cx="38" cy="12" r="4"></circle>
+                <mask id="mask-5" fill="white">
+                    <use xlink:href="#path-4"></use>
+                </mask>
+                <g id="蒙版" fill-rule="nonzero" fill="black" fill-opacity="1">
+                    <use filter="url(#filter-6)" xlink:href="#path-4"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

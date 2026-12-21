@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>set</title>
+    <defs>
+        <linearGradient x1="8.62459389%" y1="10.9871433%" x2="93.387%" y2="92.986%" id="linearGradient-1">
+            <stop stop-color="#F5F5F5" offset="0%"></stop>
+            <stop stop-color="#DCDCDC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="9.42%" y1="36.1234286%" x2="93.72%" y2="62.1221224%" id="linearGradient-2">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="set">
+            <path d="M0,46.3636364 L0,13.6363636 C0,6.10520455 6.10520455,0 13.6363636,0 L46.3636364,0 C53.8947955,0 60,6.10520455 60,13.6363636 L60,46.3636364 C60,53.8947955 53.8947955,60 46.3636364,60 L13.6363636,60 C6.10520455,60 0,53.8947955 0,46.3636364 Z" id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <path d="M17.9354396,12.0705595 C24.9641734,12.0705595 30.662088,17.7684741 30.662088,24.797208 C30.662088,28.6422974 28.9438732,32.2107846 26.0371309,34.6123845 C25.1856045,35.3159302 23.9249695,35.195968 23.2214238,34.3444415 C22.5178782,33.4929151 22.6378403,32.2322801 23.4893668,31.5287344 C25.4859376,29.8791337 26.662088,27.4364369 26.662088,24.797208 C26.662088,19.9776131 22.7550344,16.0705595 17.9354396,16.0705595 C13.1158447,16.0705595 9.20879107,19.9776131 9.20879107,24.797208 C9.20879107,27.4319886 10.3294362,29.756623 12.3264164,31.4082913 C13.1775809,32.1122749 13.2968945,33.3729714 12.5929109,34.2241359 C11.8889273,35.0753003 10.6282308,35.1946139 9.77706633,34.4906303 C6.87164292,32.0876042 5.20879107,28.6382316 5.20879107,24.797208 C5.20879107,17.7684741 10.9067057,12.0705595 17.9354396,12.0705595 Z" id="路径" fill="#000000" fill-rule="nonzero"></path>
+            <rect id="矩形" fill="#000000" x="6" y="44" width="48" height="4" rx="2"></rect>
+            <rect id="矩形" fill="#ED9F39" x="6" y="44" width="23" height="4" rx="2"></rect>
+            <circle id="椭圆形" fill="#FFFFFF" cx="28" cy="46" r="4"></circle>
+            <rect id="矩形" fill="url(#linearGradient-2)" fill-rule="nonzero" x="33" y="11" width="21" height="12" rx="6"></rect>
+            <rect id="矩形" fill="#000000" fill-rule="nonzero" x="33.75" y="11.75" width="19.5" height="10.5" rx="5.25"></rect>
+            <circle id="椭圆形" fill="#E5E5E5" fill-rule="nonzero" cx="39.1875" cy="17" r="4.875"></circle>
+            <circle id="椭圆形" fill="#FFFFFF" fill-rule="nonzero" cx="39.1875" cy="17" r="3.75"></circle>
+            <rect id="矩形" fill="url(#linearGradient-2)" fill-rule="nonzero" transform="translate(43.5, 31) scale(-1, 1) translate(-43.5, -31)" x="33" y="25" width="21" height="12" rx="6"></rect>
+            <rect id="矩形" fill="#000000" fill-rule="nonzero" transform="translate(43.5, 31) scale(-1, 1) translate(-43.5, -31)" x="33.75" y="25.75" width="19.5" height="10.5" rx="5.25"></rect>
+            <circle id="椭圆形" fill="#E5E5E5" fill-rule="nonzero" transform="translate(47.8125, 31) scale(-1, 1) translate(-47.8125, -31)" cx="47.8125" cy="31" r="4.875"></circle>
+            <circle id="椭圆形" fill="#FFFFFF" fill-rule="nonzero" transform="translate(47.8125, 31) scale(-1, 1) translate(-47.8125, -31)" cx="47.8125" cy="31" r="3.75"></circle>
+        </g>
+    </g>
+</svg>
